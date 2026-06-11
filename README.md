@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 سلام! من ایدا هستم (Aida)
 
-<!--
-**samadi84/samadi84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 دانشجوی مهندسی کامپیوتر | آینده‌ساز | عاشق کدنویسی
 
-Here are some ideas to get you started:
+خوش آمدید به دنیای کوچک من! من در مسیر یادگیری عمیق تکنولوژی هستم و عاشق حل کردن مسائل پیچیده با کدنویسی هستم.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 مهارت‌هایی که دارم و در حال یادگیری هستم:
+- 🐍 **Python** (عاشق پایتون و پروژه‌های سریع!)
+- 🛡️ **C** (در حال درک عمیق دنیای سیستم و حافظه)
+- 💻 **Computer Engineering** (ترم ۲ - در مسیر یادگیری اصول مهندسی)
+
+### 🎯 اهداف من:
+- [ ] تسلط بر ساختار داده‌ها (Data Structures)
+- [ ] ساخت اولین پروژه‌ی بزرگ با پایتون
+- [ ] رسیدن به استقلال و ساختن دنیای خودم از طریق تکنولوژی 🏠✨
